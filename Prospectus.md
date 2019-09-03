@@ -6,7 +6,7 @@
 
 ### Anticipated Growth Areas
 
-**Trung-Vuong P:** I currently have experience in mobile app development using XCode and Android Studio through coursework, and also some application development through my internship at Feyen Zylstra. For this Orkid app, we will be creating it for Android and iPhone mobile devices. So we were thinking of using Flutter as our software, or Android Studio/XCode to create the app. If we use the Flutter software, I would have to research the documentation and how to properly use it for mobile application development. If we decide to use Android Studio or XCode, then that would be much more familiar territory for me
+**Trung-Vuong P:** I currently have experience in mobile app development using XCode and Android Studio through coursework, and also some application development through my internship at Feyen Zylstra. For the ORKid app, we will be creating it for Android and IOS platforms. So we were thinking of using Flutter as our software, or Android Studio/XCode to create the app. If we use the Flutter software, I would have to research the documentation and how to properly use it for mobile application development, since I am unfamiliar with it. If we decide to use Android Studio or XCode, then that would be much more familiar territory for me, but seems like might take more developmental time overall.
 
 # Project Description
 
@@ -16,7 +16,25 @@
 
 ### Intended Features/ Backlog
 
+- Store, file, organize, and archive recipes for a restaurant
+- Ability to search for recipes entered by managers and chefs
+- Implement a pin and password functionality for employees 
+- Allow employees to add prep lists and order lists
+- Feature for compiling a Food and Beverage Inventory List
+- Measurement Conversion tool within app
+- Built-in instant order sheet for management with the restaurants saved Food Suppliers, Beverage Suppliers and Farmers 
+  (either an online option or email)  
+- Built-in search for management to view previous orders so they can be reused
+- Feature for managers to make note of all side work and bar preparations for the next shift/day which will 
+  notify all employees of his/her team and all managers
+
 ### Anticipated Platform/Tooling
+
+* Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase. We think this maybe the approach that could be easy to use for both Android and iPhone mobile development.
+
+* REACT Native uses JavaScript to create mobile apps for Android and IOS platforms.Definitely another easy approach to consider for us.
+
+* Android Studio/XCode are the two separate platforms to develop mobile apps for Android and IOS platforms respectively. These are taught in CIS 357 so we have some familiarity here with them, but timewise might not be ideal.
 
 # Relevant Ethical Principles
 
