@@ -1,1 +1,0 @@
-Here is where all of Team Orkid's journals can be accessed.
