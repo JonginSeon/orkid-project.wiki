@@ -1,5 +1,5 @@
 
-8/30/2019 (2 hours)
+8/30/2019 (2 hours)<br>
 * Created google docs for meeting with Matt on Saturday at 3pm. 
 * brainstormed what app framework we would use and prepared some question to ask in meeting 
 
