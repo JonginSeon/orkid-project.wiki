@@ -4,9 +4,14 @@
 
 **Trung-Vuong P:** Trung-Vuong is a computer science major and mathematics minor. He is currently seeking opportunities for software or application development positions in the area. Trung-Vuong’s experience comes from his internship as an application developer at Feyen Zylstra, where he worked mainly on the backend of the applications that were being built. Using the Xalt software, he helped create internal applications for the company to help keep track of time cards and daily job reports. He also did some work migrating the outdated databases from Spectrum to the new database system through Xalt. Throughout his coursework and real life experience, he is proficient at development in C, C++, Java, Python, Swift, and SQL. He also has been exposed to some JavaScript, HTML, and C# for website development.
 
+**Jongin S** Jongin Seon is a computer science major and engineering minor. He is seeking an entry-level position that can serve to refine my technical skill and allows me to demonstrate my strengths in web development and software development. Jongin had an internship at Instahub as software engineer during this summer. Jongin created calculator pages using javascript in AWS platform. Also, he used Google app script to store data in database. Throughout his intern experience and coursework, he is proficient in C, Java, Javascript, HTML, CSS, and SQL.  
+
+
 ### Anticipated Growth Areas
 
 **Trung-Vuong P:** I currently have experience in mobile app development using XCode and Android Studio through coursework, and also some application development through my internship at Feyen Zylstra. For the ORKid app, we will be creating it for Android and IOS platforms. So we were thinking of using Flutter as our software, or Android Studio/XCode to create the app. If we use the Flutter software, I would have to research the documentation and how to properly use it for mobile application development, since I am unfamiliar with it. If we decide to use Android Studio or XCode, then that would be much more familiar territory for me, but seems like might take more developmental time overall.
+
+Jongin S: I have a lot of interests in mobile development. But, I don’t have a lot of experience with creating mobile app. I am currently taking a mobile app development class this semester. I am expecting to accelerate my learning experience a lot in mobile app field as I work on this project. We are thinking to use either Flutter or React Native for android and IOS mobile. Both choices would require a good amount of time for me to learn and apply to use.
 
 # Project Description
 
